@@ -10,5 +10,5 @@ cudpp@cabdee399c2fe4912f79c63e79e93b6a59dacc03
 
 | OS | GPU | Tests Passed|
 | ------------- |:-------------:| -----:|
-| Linux Ubuntu 11.10 x64 | Tela K20c| both cudpp_testrig and cudpp_hash_testrig on -all -iterations |
-| Linux Ubuntu 11.10 x64 | Tela C20c| both cudpp_testrig and cudpp_hash_testrig on -all -iterations |
+| Linux Ubuntu 11.10 x64 | Tesla K20c| both cudpp_testrig and cudpp_hash_testrig on -all -iterations |
+| Linux Ubuntu 11.10 x64 | Tesla C2070| both cudpp_testrig and cudpp_hash_testrig on -all -iterations |
