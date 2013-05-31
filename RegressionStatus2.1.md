@@ -6,7 +6,7 @@ Hold testing information for release branch 2.1
     git checkout 2.1
 
 # QA Testing
-cudpp@cabdee399c2fe4912f79c63e79e93b6a59dacc03
+cudpp@a17adcddb8216cc023acc2d8cce90d9dd9290df0
 
 | OS | GPU | Tests Passed|
 | ------------- |:-------------:| -----:|
