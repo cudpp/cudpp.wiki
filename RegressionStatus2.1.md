@@ -9,7 +9,7 @@ Hold testing information for release branch 2.1
 cudpp@a17adcddb8216cc023acc2d8cce90d9dd9290df0
 
 | OS | GPU | CUDA Version | Tests Passed|
-| ------------- |:-------------:| -----:|
+| ------------- |:-------------:|:--------------:| -----:|
 | Linux Ubuntu 12.10 x64 | Tesla K20c | CUDA 5.5 RC | both cudpp_testrig and cudpp_hash_testrig -all |
 | Linux Ubuntu 12.10 x64 | GeForce GTX 680 | CUDA 5.5 RC | both cudpp_testrig and cudpp_hash_testrig -all |
 | Linux Ubuntu 11.10 x64 | Tesla K20c| CUDA 5.0 | both cudpp_testrig and cudpp_hash_testrig on -all -iterations |
