@@ -6,6 +6,17 @@ Hold testing information for release branch 2.1
     git checkout 2.1
 
 # QA Testing
+cudpp@12da75897bbbe2789c46836754c04be70e19036e
+
+| OS | GPU | CUDA Version | Tests Passed|
+| ------------- |:-------------:|:--------------:| -----:|
+| Linux Ubuntu 11.10 x64 | Tesla K20c | CUDA 5.5 RC | both cudpp_testrig and cudpp_hash_testrig -all |
+| Windows 7 x64 | Tesla K20c | CUDA 5.5 RC | both cudpp_testrig and cudpp_hash_testrig -all |
+| Windows 7 x64 | GTX 680 | CUDA 5.0 RC | both cudpp_testrig and cudpp_hash_testrig -all |
+
+
+
+
 cudpp@a17adcddb8216cc023acc2d8cce90d9dd9290df0
 
 | OS | GPU | CUDA Version | Tests Passed|
