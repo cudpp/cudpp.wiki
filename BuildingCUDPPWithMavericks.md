@@ -27,4 +27,8 @@ Description: Flags used by the compiler during all build types.
 Current Value:
 New Value (Enter to keep current value): -stdlib=libstdc++
 </pre>
-I've filed a bug with NVIDIA on this.
+I've filed a bug with NVIDIA on this. NVIDIA's response:
+<blockquote>
+That’s right, libc++ is chosen by default in Mavericks. Unfortunately, the current CUDA versions do not support libc++ yet.
+In section 1.1.4 in Release Notes (http://docs.nvidia.com/cuda/cuda-toolkit-release-notes/index.html#errata-cuda-tools-5-5) states that we only support libstdc++.
+</blockquote>
