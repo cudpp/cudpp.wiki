@@ -20,14 +20,14 @@ cudpp@bc0d63fde8f6d47cbd3044f9c5bfe1f114bfc559
 
 | OS | GPU | CUDA Version | Tests Passed|
 | ------------- |:-------------:|:--------------:| -----:|
-| Linux Ubuntu 12.10 x64 | Tesla K20c | CUDA 5.5 RC |  |
-| Linux Ubuntu 12.10 x64 | GeForce GTX 680 | CUDA 5.5 RC |  |
-| Linux Ubuntu 11.10 x64 | Tesla K20c| CUDA 5.0 |  |
-| Linux Ubuntu 11.10 x64 | Tesla C2070| CUDA 5.0 |  |
-| Linux RHEL 6.2 x64 | Tesla K20m | CUDA 5.5 RC |  |
-| Windows 7 x64 | Tesla K20c | CUDA 5.0 |  |
-| Windows 7 x64 | GTX 680 | CUDA 5.0 |  |
-| Windows 7 x64 | GTX 460 | CUDA 5.0 |  |
+| Linux Ubuntu 12.10 x64 | Tesla K20c | CUDA 6.0 |  |
+| Linux Ubuntu 12.10 x64 | GeForce GTX 680 | CUDA 6.0 |  |
+| Linux Ubuntu 11.10 x64 | Tesla K20c| CUDA 5.5 |  |
+| Linux Ubuntu 11.10 x64 | Tesla C2070| CUDA 5.5 |  |
+| Linux RHEL 6.2 x64 | Tesla K20m | CUDA 6.0 |  |
+| Windows 7 x64 | Tesla K20c | CUDA 5.5 |  |
+| Windows 7 x64 | GTX 680 | CUDA 5.5 |  |
+| Windows 7 x64 | GTX 460 | CUDA 5.5 |  |
 | OS X 10.8.3 | GeForce GT 650M with CUDA driver 5.0.59 | CUDA 5.0 |  |
 
 Note: OS X required setting CUDA_HOST_COMPILER to /usr/bin/llvm-gcc during cmake configuration.
