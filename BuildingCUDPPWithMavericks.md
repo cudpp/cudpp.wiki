@@ -27,6 +27,10 @@ Description: Flags used by the compiler during all build types.
 Current Value:
 New Value (Enter to keep current value): -stdlib=libstdc++
 </pre>
+This needs to be set for both library and app builds
+(the library because it needs to ask for libstdc++
+versions of standard-library primitives, and the
+app builds because they need to link against libstdc++).
 I've filed a bug with NVIDIA on this. NVIDIA's response:
 <blockquote>
 That’s right, libc++ is chosen by default in Mavericks. Unfortunately, the current CUDA versions do not support libc++ yet.
