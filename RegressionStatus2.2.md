@@ -55,6 +55,7 @@ cudpp@bc0d63fde8f6d47cbd3044f9c5bfe1f114bfc559
 | Windows 7 x64 | Tesla K20c | CUDA 5.5 |  |
 | Windows 7 x64 | GTX 680 | CUDA 5.5 |  |
 | Windows 7 x64 | GTX 460 | CUDA 5.5 |  |
-| OS X 10.8.3 | GeForce GT 650M with CUDA driver 5.0.59 | CUDA 5.0 |  |
+| OS X 10.9 | GeForce GT 750M | CUDA 6.5 RC | both cudpp_testrig and cudpp_hash_testrig -all |
+| OS X 10.9 | GeForce GT 330M | CUDA 6.0 | both cudpp_testrig and cudpp_hash_testrig -all |
 | Linux Ubuntu 14.04 x64 | GeForce GTX 860M | CUDA 5.5 | both cudpp_testrig and cudpp_hash_testrig -all |
 Note: OS X required setting CUDA_HOST_COMPILER to /usr/bin/llvm-gcc during cmake configuration.
