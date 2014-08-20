@@ -43,7 +43,7 @@ cudpp@93740e1623f794f8ed9877c4f0b2af399a836539
 
 
 
-cudpp@bc0d63fde8f6d47cbd3044f9c5bfe1f114bfc559
+cudpp@9448cea0a45e1026aea0607605d1ae770cdf522d
 
 | OS | GPU | CUDA Version | Tests Passed|
 | ------------- |:-------------:|:--------------:| -----:|
