@@ -48,7 +48,7 @@ cudpp@9448cea0a45e1026aea0607605d1ae770cdf522d
 | OS | GPU | CUDA Version | Tests Passed|
 | ------------- |:-------------:|:--------------:| -----:|
 | Linux Ubuntu 14.04 x64 | GeForce GTX 860M | CUDA 5.5 | both cudpp_testrig and cudpp_hash_testrig -all |
-| Linux Ubuntu 12.10 x64 | GeForce GTX 680 | CUDA 6.0 |  |
+| Linux Ubuntu 12.04 x86_64 | GeForce GTX 680 | CUDA 5.0 | both cudpp_testrig and cudpp_hash_testrig -all |
 | Linux Ubuntu 11.10 x64 | Tesla K20c| CUDA 5.5 |  |
 | Linux Ubuntu 11.10 x64 | Tesla C2070| CUDA 5.5 |  |
 | Linux RHEL 6.2 x64 | Tesla K20m | CUDA 6.0 |  |
