@@ -37,8 +37,8 @@ cudpp@93740e1623f794f8ed9877c4f0b2af399a836539
 
 | OS | GPU | CUDA Version | Tests Passed|
 | ------------- |:-------------:|:--------------:| -----:|
-| Linux Ubuntu 12.04 x86 | Tesla K20c | CUDA 5.5  | both cudpp_testrig and cudpp_hash_testrig -all |
-| Linux Ubuntu 12.04 x86 | Tesla K40c | CUDA 6.0 | both cudpp_testrig and cudpp_hash_testrig -all |
+| Linux Ubuntu 12.04 x86_64 | Tesla K20c | CUDA 5.5  | both cudpp_testrig and cudpp_hash_testrig -all |
+| Linux Ubuntu 12.04 x86_64 | Tesla K40c | CUDA 6.0 | both cudpp_testrig and cudpp_hash_testrig -all |
 
 
 
