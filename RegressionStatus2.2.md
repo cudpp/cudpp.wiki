@@ -38,8 +38,8 @@ cudpp@f9b67db615ae44d4d880496772a55db7612e47cc
 
 | OS | GPU | CUDA Version | CUDA/GPU Driver Versions | Tests Passed | Date |
 | ------------- |:-------------:|:--------------:|:--------------:|:-----:|:-----:|
-| OS X 10.9.4 | GT 750M (SM 3.0) | CUDA 6.5 | 6.5.14/8.26.26 310.40.45f01 | both cudpp_testrig and cudpp_hash_testrig -all | 24 Aug 2014 |
-| OS X 10.9.4 | GT 330M (SM 1.2) | CUDA 6.0 | 6.0.37/8.24.15 310.90.9.05f01 | cudpp_testrig (hash does not work on SM < 2.0) | 24 Aug 2014 |
+| OS X 10.9.4 | GT 750M (SM 3.0) | CUDA 6.5 | 6.5.14/8.26.26 310.40.45f01 | cudpp_testrig -all,  cudpp_hash_testrig -all | 24 Aug 2014 |
+| OS X 10.9.4 | GT 330M (SM 1.2) | CUDA 6.0 | 6.0.37/8.24.15 310.90.9.05f01 | cudpp_testrig -all (hash does not work on SM < 2.0) | 24 Aug 2014 |
 cudpp@93740e1623f794f8ed9877c4f0b2af399a836539
 
 | OS | GPU | CUDA Version | Tests Passed|
