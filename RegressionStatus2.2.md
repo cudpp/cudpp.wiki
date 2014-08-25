@@ -36,32 +36,13 @@ $ bin/cudpp_hash_testrig -all
 
 cudpp@0e373cf9ad761e1082eb28e7e60db2cad8aeb177
 
+
 | OS | GPU | CUDA Version | CUDA/GPU Driver Versions | Tests Passed | Date |
 | ------------- |:-------------:|:--------------:|:--------------:|:-----:|:-----:|
 | OS X 10.9.4 | GT 750M (SM 3.0) | CUDA 6.5 | 6.5.14/8.26.26 310.40.45f01 | cudpp_testrig -all,  cudpp_hash_testrig -all | 24 Aug 2014 |
 | OS X 10.9.4 | GT 330M (SM 1.2) | CUDA 6.0 | 6.0.37/8.24.15 310.90.9.05f01 | cudpp_testrig -all (hash does not work on SM < 2.0) | 24 Aug 2014 |
-cudpp@93740e1623f794f8ed9877c4f0b2af399a836539
-
-| OS | GPU | CUDA Version | Tests Passed|
-| ------------- |:-------------:|:--------------:| -----:|
-| Linux Ubuntu 12.04 x86_64 | Tesla K20c | CUDA 5.5  | both cudpp_testrig and cudpp_hash_testrig -all |
-| Linux Ubuntu 12.04 x86_64 | Tesla K40c | CUDA 6.0 | both cudpp_testrig and cudpp_hash_testrig -all |
-
-
-
-
-cudpp@9448cea0a45e1026aea0607605d1ae770cdf522d
-
-| OS | GPU | CUDA Version | Tests Passed|
-| ------------- |:-------------:|:--------------:| -----:|
-| Linux Ubuntu 14.04 x64 | GeForce GTX 860M | CUDA 5.5 | both cudpp_testrig and cudpp_hash_testrig -all |
-| Linux Ubuntu 12.04 x86_64 | GeForce GTX 680 | CUDA 5.0 | both cudpp_testrig and cudpp_hash_testrig -all |
-| Linux Mint 16 Petra | GeForce GTX 680 | CUDA 6.5 | both cudpp_testrig and cudpp_hash_testrig -all |
-| Windows 7 x64 | Tesla K20c | CUDA 5.5 |  |
-| Windows 7 x64 | GTX 680 | CUDA 5.5 | both cudpp_testrig and cudpp_hash_testrig -all |
-| Windows 7 x64 | GTX 460 | CUDA 5.5 |  |
-| OS X 10.9 | GeForce GT 750M | CUDA 6.5 RC | both cudpp_testrig and cudpp_hash_testrig -all |
-| OS X 10.9 | GeForce GT 330M | CUDA 6.0 | both cudpp_testrig and cudpp_hash_testrig -all |
-| OS X 10.9.4 | GeForce GT 330M | CUDA 6.0.54 with CUDA driver 310.90 | both cudpp_testrig and cudpp_hash_testrig -all |
+| Linux Ubuntu 12.04 x86_64 | Tesla K20c | CUDA 5.5  | both cudpp_testrig and cudpp_hash_testrig -all | 24 Aug 2014 |
+| Linux Ubuntu 12.04 x86_64 | Tesla K40c | CUDA 6.0 | both cudpp_testrig and cudpp_hash_testrig -all | 24 Aug 2014 |
+| Linux Ubuntu 14.04 x64 | GeForce GTX 860M | CUDA 5.5 | both cudpp_testrig and cudpp_hash_testrig -all | 24 Aug 2014 |
 
 Note: OS X required setting CUDA_HOST_COMPILER to /usr/bin/llvm-gcc during cmake configuration.
