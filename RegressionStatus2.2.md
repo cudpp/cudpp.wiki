@@ -44,5 +44,6 @@ cudpp@0e373cf9ad761e1082eb28e7e60db2cad8aeb177
 | Linux Ubuntu 12.04 x86_64 | Tesla K20c | CUDA 5.5 | 5.5/331.62 | both cudpp_testrig and cudpp_hash_testrig -all | 24 Aug 2014 |
 | Linux Ubuntu 12.04 x86_64 | Tesla K40c | CUDA 6.0 | 6.0/331.67 | both cudpp_testrig and cudpp_hash_testrig -all | 24 Aug 2014 |
 | Linux Ubuntu 12.04 x86_64 | GeForce GTX 680 | CUDA 5.0 | 5.0/331.49 | both cudpp_testrig and cudpp_hash_testrig -all | 24 Aug 2014 |
+| Linux Mint 16 Petra | GeForce GTX 680 | CUDA 6.5 | 6.5/331.67 | both cudpp_testrig and cudpp_hash_testrig -all | 25 Aug 2014 |
 
 Note: OS X required setting CUDA_HOST_COMPILER to /usr/bin/llvm-gcc during cmake configuration.
