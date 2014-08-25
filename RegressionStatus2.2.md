@@ -34,7 +34,7 @@ $ bin/cudpp_hash_testrig -all
 
 # QA Testing
 
-cudpp@f9b67db615ae44d4d880496772a55db7612e47cc
+cudpp@0e373cf9ad761e1082eb28e7e60db2cad8aeb177
 
 | OS | GPU | CUDA Version | CUDA/GPU Driver Versions | Tests Passed | Date |
 | ------------- |:-------------:|:--------------:|:--------------:|:-----:|:-----:|
