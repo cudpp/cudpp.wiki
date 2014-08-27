@@ -48,5 +48,7 @@ cudpp@0e373cf9ad761e1082eb28e7e60db2cad8aeb177
 | Windows 7 Professional 64-bit SP1 | GTX 750 Ti (SM 5.0) | CUDA 6.5 | 6.5.14/340.62 |  both cudpp_testrig and cudpp_hash_testrig -all | 25 Aug 2014 |
 | Windows 7 Professional 64-bit SP1 | GTX 750 Ti (SM 5.0) | CUDA 6.0 | 6.0.1/337.88 |  both cudpp_testrig and cudpp_hash_testrig -all | 26 Aug 2014 |
 | Linux Ubuntu 14.04 LTS x86_64 | GeForce GTX 860M | CUDA 5.5 | 5.5.0/331.38 |  both cudpp_testrig and cudpp_hash_testrig -all | 26 Aug 2014 |
+| Windows 7 Home Premium 64-bit SP1 | GeForce GTX 770M | CUDA 6.0 | 6.0/332.88 |  both cudpp_testrig and cudpp_hash_testrig -all | 27 Aug 2014 |
+
 
 Note: OS X required setting CUDA_HOST_COMPILER to /usr/bin/llvm-gcc during cmake configuration.
