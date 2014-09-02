@@ -14,13 +14,13 @@ http://www.cmake.org/cmake/resources/software.html
 
 = Command Line =
 
-{{{cmake <path to CUDPP source tree>}}}.  
+  cmake <path to CUDPP source tree> .  
 
 If the current directory is the CUDPP source tree, you will perform an in-source build, which can clutter up the source tree with intermediate files and cmake scripts.  It is preferable to  run cmake from a different directory outside the source tree, known as an [http://www.vtk.org/Wiki/CMake_FAQ#Out-of-source_build_trees out-of-source build].
 
 If you need to set any options for the build script/makefile generation, you can run cmake interactively with the following command.
 
-{{{cmake -i <path to CUDPP source tree>}}}
+  cmake -i <path to CUDPP source tree>
 
 = cmake-gui =
 
@@ -41,18 +41,18 @@ Useful options to set:
 * BUILD_SHARED_LIBS: set to on to build dynamic/shared CUDPP libraries, off to build static libraries
 * CUDA_VERBOSE_BUILD: Print out commands run while compiling CUDA source files
 * CUDA_VERBOSE_PTXAS: Print out the output of --ptxas-options=-verbose, which displays details of shared memory, registers, and constants used by CUDA device kernels.
-  
+
 == Debug vs. Release builds ==
 
 The default cmake build is release.  To generate debug CUDPP libraries, use
 
-cmake -DCMAKE_BUILD_TYPE=Debug
+  cmake -DCMAKE_BUILD_TYPE=Debug
 
 = Example cmake interactive transcript =
 
 The following shows a transcript of generating an [http://www.vtk.org/Wiki/CMake_FAQ#Out-of-source_build_trees out-of-source build tree] for CUDPP on Windows 7.
 
-{{{
+```
 C:\src>mkdir cudpp_test
 
 C:\src>cd cudpp_test
@@ -140,7 +140,6 @@ Please wait while cmake processes CMakeLists.txt files....
 
 
 CMake complete, run make to build project.
-
-}}}
+```
 
 On Windows, rather than running make, you just open the generated cudpp.sln in your source directory.
