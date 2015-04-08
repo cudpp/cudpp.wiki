@@ -1,7 +1,7 @@
 ''Regression status for 2.0''
 
 [[Phase-QA]]
-  # please enter latest results at the TOP of this file.
+ # please enter latest results at the TOP of this file.
 
 = r267 -all -iterations=1 =
 cudpp_testrig and cudpp_hash_testrig pass on Windows 7 / CUDA 4.0 / GTX 480 and Quadro FX 4800
