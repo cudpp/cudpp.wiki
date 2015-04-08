@@ -4,23 +4,22 @@ Design notes for cudppTune(), the auto-tuning interface for CUDPP Plans.
 = Introduction =
 
 Ideally we should only add a single new function to the public interface:
-{{{
+
 CUDPP_RESULT cudppTune(CUDPPHandle plan, CUDPPTuneConfig config);
-}}}
+
 
 
 
 
 In addition we add the CUDPPTuneConfig struct:
 
-{{{
 struct CUDPPTuneConfig
 {
    CUDPPTuneOptions options; // or possibly a more flexible method
    float timeLimit;
    String tuneFilePath;
 };
-}}}
+
 
 cudppTune() calls an internal tune function in the CUDPPPlan subclass indicated by the CUDPPHandle passed to it, which runs experiments as needed and changes parameters stored in the plan based on the results.  
 
