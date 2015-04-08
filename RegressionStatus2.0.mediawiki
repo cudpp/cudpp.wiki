@@ -3,7 +3,7 @@
 [[Phase-QA]]
  # please enter latest results at the TOP of this file.
 
-= r267 -all -iterations'='1 =
+= r267 -all -iterations\=1 =
 cudpp_testrig and cudpp_hash_testrig pass on Windows 7 / CUDA 4.0 / GTX 480 and Quadro FX 4800
 
 cudpp_testrig and cudpp_hash_testrig pass on CentOS Linux x64 / CUDA 4.0 / Tesla C2050
