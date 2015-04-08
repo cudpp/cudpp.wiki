@@ -22,10 +22,10 @@ In addition we add the CUDPPTuneConfig struct:
 cudppTune() calls an internal tune function in the CUDPPPlan subclass indicated by the CUDPPHandle passed to it, which runs experiments as needed and changes parameters stored in the plan based on the results.  
 
 == Notes ==
-  * Any CUDPPPlan subclass should have default settings that provide decent performance for common parameters so that any algorithm can be run without tuning.
-  * The timeLimit field in CUDPPTuneConfig should have a reasonable default, and is to be used to limit the amount of time spent searching for an optimal tuning.
-  * We need a mechanism for storing the tuning results between application runs.  See below.
-  * We need to make sure it's easy to add tuning for new algorithms.  We should design a standard interface for querying tunable parameters and their valid ranges or values.
+* Any CUDPPPlan subclass should have default settings that provide decent performance for common parameters so that any algorithm can be run without tuning.
+* The timeLimit field in CUDPPTuneConfig should have a reasonable default, and is to be used to limit the amount of time spent searching for an optimal tuning.
+* We need a mechanism for storing the tuning results between application runs.  See below.
+* We need to make sure it's easy to add tuning for new algorithms.  We should design a standard interface for querying tunable parameters and their valid ranges or values.
 
 = Tuning Storage =
 
