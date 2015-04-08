@@ -1,4 +1,4 @@
-$label= Phase-Requirements,Phase-Design
+$label= $client->makeLabel('MyLabel');Phase-Requirements,Phase-Design
 Design notes for cudppTune(), the auto-tuning interface for CUDPP Plans.
 
 = Introduction =
