@@ -1,4 +1,4 @@
-[[Category:Phase-Requirements,Phase-Design]]
+[[Phase-Requirements,Phase-Design]]
 
 Design notes for cudppTune(), the auto-tuning interface for CUDPP Plans.
 
