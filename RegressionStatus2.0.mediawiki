@@ -3,9 +3,7 @@
 [[Phase-QA]]
  # please enter latest results at the TOP of this file.
 
-{{#switchtablink:Second section header|Click here to go to the next tab...}}
-
-= r267 -all -iterations=1 =
+== r267 -all -iterations=1 ==
 cudpp_testrig and cudpp_hash_testrig pass on Windows 7 / CUDA 4.0 / GTX 480 and Quadro FX 4800
 
 cudpp_testrig and cudpp_hash_testrig pass on CentOS Linux x64 / CUDA 4.0 / Tesla C2050
@@ -44,7 +42,7 @@ Cuda compilation tools, release 4.0, V0.2.1221
 [mharris@compute-0-4 bin]$ gcc --version
 gcc (GCC) 4.1.2 20080704 (Red Hat 4.1.2-44)
 
-= r235, -all -iterations==1 =
+== r235, -all -iterations=1 ==
 Passes on Dirac/Fermi and Dirac/Tesla (JDO, Mon Jul 25)
 
 Passes on MacBook Pro "nanaimo-bar" / OS X Lion / GF220 (JDO, Mon Jul 25)
