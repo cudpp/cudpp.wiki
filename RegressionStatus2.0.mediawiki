@@ -2,7 +2,9 @@
 
 [[Phase-QA]]
  # please enter latest results at the TOP of this file.
-<headertabs />
+
+{{#switchtablink:Second section header|Click here to go to the next tab...}}
+
 = r267 -all -iterations=1 =
 cudpp_testrig and cudpp_hash_testrig pass on Windows 7 / CUDA 4.0 / GTX 480 and Quadro FX 4800
 
