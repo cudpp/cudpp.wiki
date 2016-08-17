@@ -33,10 +33,10 @@ Once you have set the necessary options (see below), click "Generate" to generat
 
 Go to the directory you set in "Where to build the binaries", and run make (`*`nix), or open the cudpp.sln (Windows).
 
-= Options =
-
-CUDPP TESTS (IMPORTANT):
+= CUDPP TESTS =
 When CUDPP_BUILD_APPLICATIONS is set to ON, the CUDPP testrig is built and most of the tests can be run. Some of the tests require extra testing data, which is not part of the master branch, due to their size. To retrieve this data, clone the CUDPP test branch.
+
+= Options =
 
 Useful options to set:
 * CMAKE_BUILD_TYPE: set to Debug for debug builds, Release (or blank) for release builds.  Not needed on Windows.
