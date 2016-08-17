@@ -34,7 +34,7 @@ Once you have set the necessary options (see below), click "Generate" to generat
 Go to the directory you set in "Where to build the binaries", and run make (`*`nix), or open the cudpp.sln (Windows).
 
 = CUDPP Tests =
-When CUDPP_BUILD_APPLICATIONS is set to ON, the CUDPP testrig is built and most of the tests can be run. Some of the tests require extra testing data, which is not part of the master branch, due to the size of this data. To retrieve this data, clone the CUDPP test branch.
+When CUDPP_BUILD_APPLICATIONS is set to ON, the CUDPP testrig is built and most of the tests can be run. Some of the tests require extra testing data, which is not part of the master branch, due to the size of the data. To retrieve this data, clone the CUDPP test branch.
 
 = Options =
 
