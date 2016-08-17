@@ -35,8 +35,10 @@ Go to the directory you set in "Where to build the binaries", and run make (`*`n
 
 = Options =
 
-Useful options to set:
+CUDPP TESTS (IMPORTANT):
+When CUDPP_BUILD_APPLICATIONS is set to ON, the CUDPP testrig is built and most of the tests can be run. Some of the tests require extra testing data, which is not part of the master branch, due to their size. To retrieve this data, clone the CUDPP test branch.
 
+Useful options to set:
 * CMAKE_BUILD_TYPE: set to Debug for debug builds, Release (or blank) for release builds.  Not needed on Windows.
 * BUILD_APPLICATIONS: set to on to build the CUDPP example applications and testrig in addition to CUDPP libraries.
 * BUILD_SHARED_LIBS: set to on to build dynamic/shared CUDPP libraries, off to build static libraries
