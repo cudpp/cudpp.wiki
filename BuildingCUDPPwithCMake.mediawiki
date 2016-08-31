@@ -37,9 +37,9 @@ Go to the directory you set in "Where to build the binaries", and run make (`*`n
 When the CMake option CUDPP_BUILD_APPLICATIONS is set to ON, the CUDPP testrig is built and most of the tests can be run. Some of the tests require extra testing data, which is not part of the master branch, due to the size of the data. To retrieve this data, clone the CUDPP test branch. The data is stored in cudpp/apps/data/.
 
 = MultiSplit =
-...
+```
 Run like this
-...
+```
 
 = Options =
 
