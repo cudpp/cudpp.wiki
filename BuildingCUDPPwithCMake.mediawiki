@@ -38,7 +38,16 @@ When the CMake option CUDPP_BUILD_APPLICATIONS is set to ON, the CUDPP testrig i
 
 = MultiSplit =
 ```
-Run like this
+__device__ unsigned int myBucketMapper(unsigned int element)
+{
+...
+}
+
+static unsigned int *myBucketMapperHostPtr(unsigned int) = myBucketMapper;
+
+```
+```
+cudppMultisplitCustomBucketMapper(myBucketMapperHostPtr)
 ```
 
 = Options =
