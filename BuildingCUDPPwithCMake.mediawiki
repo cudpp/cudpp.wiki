@@ -47,7 +47,7 @@ static unsigned int *myBucketMapperHostPtr(unsigned int) = myBucketMapper;
 
 ```
 ```
-cudppMultisplitCustomBucketMapper(myBucketMapperHostPtr)
+cudppMultisplitCustomBucketMapper(plan, keys, values, numElements, numBuckets, myBucketMapperHostPtr)
 ```
 
 = Options =
