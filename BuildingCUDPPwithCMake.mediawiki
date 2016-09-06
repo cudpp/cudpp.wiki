@@ -37,18 +37,21 @@ Go to the directory you set in "Where to build the binaries", and run make (`*`n
 When the CMake option CUDPP_BUILD_APPLICATIONS is set to ON, the CUDPP testrig is built and most of the tests can be run. Some of the tests require extra testing data, which is not part of the master branch, due to the size of the data. To retrieve this data, clone the CUDPP test branch. The data is stored in cudpp/apps/data/.
 
 = MultiSplit =
-To use CUDPP multisplit with a custom bucket mapper function, define the custom bucket mapper function as a device function. Create a static host function pointer within the same file, and assign the device function to it.
+To use CUDPP multisplit with a custom bucket mapper function, define the custom bucket mapper function as a device function. The function must accept one unsigned int argument (the element) and return an unsigned int (the bucket). Create a static device function pointer variable within the same file, and assign the device function to it.
 ```
 __device__ unsigned int myBucketMapper(unsigned int element)
 {
 ...
 }
 
-static unsigned int *myBucketMapperHostPtr(unsigned int) = myBucketMapper;
+// static variable
+__device__ unsigned int (*myBucketMapperStatic)(unsigned int) = myBucketMapper;
 
 ```
-Pass the host function pointer as the last argument to cudppMultisplitCustomBucketMapper.
+Create a host function pointer variable and use cudaMemcpyFromSymbol to copy the device function address to the host variable. Then pass the host variable as the last argument to cudppMultisplitCustomBucketMapper.
 ```
+unsigned int (*myBucketMapperHostPtr)(unsigned int);
+cudaMemcpyFromSymbol(&myBucketMapperHostPtr, myBucketMapperStatic, sizeof(unsigned int (*)(unsigned int)));
 cudppMultisplitCustomBucketMapper(plan, keys, values, numElements, numBuckets, myBucketMapperHostPtr)
 ```
 
