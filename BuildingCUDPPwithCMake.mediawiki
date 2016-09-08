@@ -54,6 +54,11 @@ unsigned int (*myBucketMapperHostPtr)(unsigned int);
 cudaMemcpyFromSymbol(&myBucketMapperHostPtr, myBucketMapperStatic, sizeof(unsigned int (*)(unsigned int)));
 cudppMultisplitCustomBucketMapper(plan, keys, values, numElements, numBuckets, myBucketMapperHostPtr)
 ```
+Note: before using this function, ensure that the the bucket_mapper variable in your CUDPPConfiguration is set to CUDPP_CUSTOM_BUCKET_MAPPER.
+```
+CUDPPConfiguration config;
+config.bucket_mapper = CUDPP_CUSTOM_BUCKET_MAPPER;
+```
 
 = Options =
 
