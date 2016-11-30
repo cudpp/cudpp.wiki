@@ -27,7 +27,7 @@ On Linux, you can use $ make -j8 to double the speed of building.
 
 # Testing
 ````
-$ bin/cudpp_testrig -all -iterations=1
+$ bin/cudpp_testrig -all
 $ bin/cudpp_hash_testrig -all
 ````
 
