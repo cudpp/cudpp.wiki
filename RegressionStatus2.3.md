@@ -38,7 +38,7 @@ cudpp@a6fc5b34f61ebaf86a00cb2b70b154e88ba9895e
 
 | OS | GPU | CUDA Version | CUDA/GPU Driver Versions | Tests Passed | Date |
 | ------------- |:-------------:|:--------------:|:--------------:|:-----:|:-----:|
-| Linux Ubuntu 16.04 LTS x86_64 | GeForce GTX 680 | CUDA 6.5 | 5.5.0/331.38 |  cudpp_testrig -all | 30 Nov 2016 |
+| Linux Ubuntu 13.04 LTS x86_64 | GeForce GTX 680 | CUDA 6.5 | 5.5.0/331.38 |  cudpp_testrig -all | 30 Nov 2016 |
 | Windows 7 Home Premium 64-bit SP1 | GeForce GTX 680 | CUDA 6.5 | 6.0/332.88 |  cudpp_testrig -all | 30 Nov 2016 | 
 | OS X 10.12.1 | GeForce GT 750M | CUDA 8.0 | 8.0.53/355.10 |  cudpp_testrig -all | 30 Nov 2016 | 
 
